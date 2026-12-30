@@ -1,0 +1,11 @@
+genesis-world
+torch
+numpy
+gymnasium
+imageio
+imageio-ffmpeg
+opencv-python
+matplotlib
+tqdm
+tensorboard
+pyyaml

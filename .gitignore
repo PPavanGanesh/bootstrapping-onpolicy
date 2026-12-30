@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pt
+*.npz
+checkpoints/
+demos/
+runs/
+bc_eval_videos/
+.venv/
