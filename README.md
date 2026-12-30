@@ -1,4 +1,4 @@
-# Cube stacking with behavior cloning and PPO
+# Bootstrapping PPO: cube stacking with behavior cloning
 
 A Franka Panda cube stacking environment in the [Genesis](https://github.com/Genesis-Embodied-AI/Genesis) simulator, with a training pipeline that clones scripted demonstrations and then fine-tunes the policy with PPO.
 
